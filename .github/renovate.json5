@@ -10,14 +10,8 @@
     title: "Renovate Dashboard",
     pinned: true,
   },
-  enabledManagers: [
-    "dockerfile",
-    "github-actions",
-    "poetry",
-    "mise",
-  ],
+  minimumReleaseAge: "1 days",
   minimumReleaseAgeBehaviour: "timestamp-optional",
-  minimumReleaseAge: "3 days",
   schedule: [
     "* * 5 * *"
   ],
@@ -161,5 +155,8 @@
       matchPackageNames: ["/python/"],
       allowedVersions: "==3.13"
     },
-  ]
+  ],
+  "docker-compose": {
+    enabled: false,
+  }
 }
