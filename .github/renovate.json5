@@ -51,9 +51,9 @@
       separateMajorMinor: false,
     },
     {
-      description: "Poetry Group",
-      groupName: "poetry",
-      matchManagers: ["poetry"],
+      description: "Python Group",
+      groupName: "python",
+      matchCategories: ["python"],
       matchPackageNames: ["*"],
       group: {
         commitMessageTopic: "{{{groupName}}} group",
